@@ -240,10 +240,13 @@ OBX|2|NM|HR||72|bpm
    ```bash
    dotnet run
    ```
-3. The API will be available at the URL shown in the console (typically `http://localhost:5000` or `https://localhost:5001`).
+3. The API will be available at the URL shown in the console:
+   - **HTTP:** `http://localhost:5161`
+   - **HTTPS:** `https://localhost:7007`
 
 ### Accessing Documentation
 The project includes **Swagger UI** for easy exploration of the endpoints:
-- **Swagger UI:** `https://localhost:[PORT]/swagger`
+- **Swagger UI (HTTPS):** `https://localhost:7007/swagger`
+- **Swagger UI (HTTP):** `http://localhost:5161/swagger`
 - Once the app is running, it will automatically open to the Swagger page.
 - You can use the "Try it out" feature to interact with the API directly from the browser.
